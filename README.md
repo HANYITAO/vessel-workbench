@@ -74,14 +74,14 @@
 | HAPAG 赫伯罗特 | 支持 | 支持 | 不支持 |
 | HMM 韩新海运 | 支持 | 不支持 | 支持 |
 | ONE 海洋网联 | 支持 | 通用/待验证 | 通用/待验证 |
-| MSK 马士基 | 通用 | 通用 | 通用 |
-| LESCHACO 力运 | 通用 | 通用 | 通用 |
-| DHL 敦豪 | 通用 | 通用 | 通用 |
-| CROI 嘉顿 | 通用 | 不支持 | 通用 |
+| MSK 马士基 | 支持 | 支持 | 支持 |
+| LESCHACO 力运 | 支持 | 不支持 | 不支持 |
+| DHL 敦豪 | 支持 | 不支持 | 不支持 |
+| CROI 嘉顿 | 支持 | 不支持 | 不支持 |
 | BDP PSA BDP | 支持 | 不支持 | 不支持 |
 | SINO 长锦商船 | 不支持 | 不支持 | 支持 |
-| WANHAI 万海航运 | 不支持 | 不支持 | 支持 |
-| VANGUARD | 支持 | 不支持 | 通用（HBL 货代提单） |
+| WANHAI 万海航运 | 不支持 | 支持 | 支持 |
+| VANGUARD | 支持 | 不支持 | 不支持 |
 
 > 三类都支持的船司：**COSCO、EVG、MSC、OOCL**。
 > "按单号形态自动判别"的船司直接导入对应格式单号即可；OOCL 需在环境变量里设 `OOCL_TRACK_TYPE`（booking/bl/cont）。
@@ -93,14 +93,11 @@
 适用于 NAS（飞牛 / 群晖 / 威联通）或有 Docker 的 Linux 服务器。
 
 ```bash
-# 1. 下载本仓库
-git clone <你的仓库地址>.git vessel-workbench
+# 1. 首次启动（纯云端版；如需要本地 Ollama 见 docker-compose.yml 里的 ollama 服务）
 cd vessel-workbench
-
-# 2. 首次启动（纯云端版；如需要本地 Ollama 见 docker-compose.yml 里的 ollama 服务）
 docker compose up -d --build
 
-# 3. 浏览器打开
+# 2. 浏览器打开
 # http://<主机IP>:8084
 ```
 
@@ -215,3 +212,11 @@ A：目前仅 HAPAG 已实现；其它船司若选了此模式会自动回退为
 - **v3.11.0**：批量下载截图。
 - **v3.10.0**：定时计划工作流（截图→失败重截→未到港识别）。
 - **v3.9.0**：定时任务插件化、截图失败提示、船司折叠、分页。
+
+---
+
+## 下载地址
+- **v3.16.0**:
+  Windows:
+  船司插件：https://pan.quark.cn/s/426f4281626f   提取码：dUms
+  Docker：https://pan.quark.cn/s/0ddcde66b2fe    提取码：xiLE
