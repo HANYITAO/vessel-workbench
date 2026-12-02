@@ -225,7 +225,9 @@ A：目前仅 HAPAG 已实现；其它船司若选了此模式会自动回退为
 - **v3.16.0**:
 - 
   Windows:https://pan.quark.cn/s/41302675457e    提取码：UwZn
-  
-  船司插件：https://pan.quark.cn/s/426f4281626f    提取码：dUms
-  
+
   Docker：https://pan.quark.cn/s/0ddcde66b2fe    提取码：xiLE
+  
+  船司查询插件正在重新优化重建中。
+  
+  
